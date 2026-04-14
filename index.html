@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>The Wedding of Devanno & Annora</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="no-scroll">
+
+    <audio id="lagu" loop
+        src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Chopin_-_Nocturne_op._9_no._2.ogg"></audio>
+
+    <div class="app-container">
+
+        <div id="music-control" onclick="toggleMusic()">
+            <i class="fa-solid fa-compact-disc fa-spin"></i>
+        </div>
+
+        <section id="cover">
+            <p class="cover-subtitle">The Wedding Of</p>
+            <h1 class="cover-title">Devanno<br>& Annora</h1>
+            <div class="guest-box">
+                <p>Kepada Yth.</p>
+                <h2 id="nama-tamu-cover">Tamu Spesial</h2>
+            </div>
+            <button onclick="bukaUndangan()" class="btn-open">BUKA UNDANGAN</button>
+        </section>
+
+        <main id="main-content">
+
+            <section class="hero-section">
+                <p class="hero-top-text">The Wedding Of</p>
+                <h1 class="hero-names">Devanno Putra<br><span class="and">and</span><br>Annora Putri</h1>
+            </section>
+
+            <div class="hero-image-wrapper reveal">
+                <img src="assets/mempelai (3).jpg" alt="Prewedding">
+                <div class="monogram-overlay">D&A</div>
+            </div>
+
+            <section class="date-section reveal">
+                <div class="date-display">
+                    AUG <span class="big">28</span> 2028
+                </div>
+                <p class="quote">"Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu istri-istri dari
+                    jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya..." <br>(QS. Ar-Rum: 21)</p>
+            </section>
+
+            <section class="program-section reveal">
+                <svg class="floral-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 90 C50 90 40 60 20 50 C40 40 50 10 50 10 C50 10 60 40 80 50 C60 60 50 90 50 90 Z"
+                        fill="none" stroke="currentColor" stroke-width="2" />
+                    <circle cx="50" cy="50" r="10" fill="currentColor" />
+                </svg>
+                <h2 class="section-title">The Program</h2>
+                <div class="program-list">
+                    <p><span>08:00 AM</span> Akad Nikah</p>
+                    <p><span>11:00 AM</span> Resepsi</p>
+                    <p><span>01:00 PM</span> Ramah Tamah</p>
+                    <p><span>03:00 PM</span> Foto Bersama</p>
+                </div>
+            </section>
+
+            <section class="story-section reveal">
+                <div class="wave-top"></div>
+                <svg class="decor-svg decor-1" viewBox="0 0 100 100">
+                    <path d="M10 90 Q 50 50 90 10 M 50 50 Q 80 80 90 90 M 50 50 Q 20 20 10 10" stroke="currentColor"
+                        stroke-width="3" fill="none" />
+                    <circle cx="90" cy="10" r="5" />
+                    <circle cx="10" cy="90" r="5" />
+                </svg>
+
+                <h2 class="section-title" style="margin-bottom: 20px;">Our Love Story</h2>
+                <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80"
+                    alt="Love Story Image">
+                <p>Pertemuan kami dimulai pada tahun 2020 di sebuah kafe kecil bernuansa hijau di sudut kota. Berawal
+                    dari percakapan sederhana tentang buku dan musik, kami menemukan banyak kesamaan yang membuat kami
+                    merasa nyaman satu sama lain.</p>
+                <p>Setelah melewati berbagai musim bersama, tawa, dan air mata, pada akhir tahun 2023, Devanno
+                    mengutarakan niat baiknya. Dan kini, kami siap melangkah bersama mengarungi lautan kehidupan yang
+                    baru.</p>
+            </section>
+
+            <section class="gallery-section reveal">
+                <h2 class="section-title">The Gallery</h2>
+                <p style="font-size: 0.8rem; margin-bottom: 20px; color: #555;">(Geser ke kiri untuk melihat foto)</p>
+                <div class="carousel-wrapper">
+                    <img src="assets/mempelai (1).jpg" alt="Gallery 1">
+                    <img src="assets/mempelai (2).jpg" alt="Gallery 2">
+                    <img src="assets/mempelai (3).jpg" alt="Gallery 3">
+                </div>
+            </section>
+
+            <section class="venue-section reveal">
+                <h2 class="section-title">The Venues</h2>
+
+                <div class="venue-card">
+                    <img src="assets/masjid.jpg" alt="Mosque">
+                    <div class="venue-info">
+                        <h3>AKAD NIKAH</h3>
+                        <p><strong>Masjid Agung Al-Akbar</strong><br>Jl. Pagesangan Raya, Surabaya</p>
+                        <a href="#" class="btn-map"><i class="fa-solid fa-map-location-dot"></i> Buka Peta</a>
+                    </div>
+                </div>
+
+                <div class="venue-card">
+                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80"
+                        alt="Reception">
+                    <div class="venue-info">
+                        <h3>RECEPTION</h3>
+                        <p><strong>Grand Botanical Garden</strong><br>Jl. Raya Tumbuhan Indah No. 1</p>
+                        <a href="#" class="btn-map"><i class="fa-solid fa-map-location-dot"></i> Buka Peta</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="rsvp-section reveal" style="position: relative; overflow: hidden;">
+                <svg class="decor-svg decor-2" viewBox="0 0 100 100">
+                    <path d="M10 50 Q 50 10 90 50 T 10 50" stroke="currentColor" stroke-width="2" fill="none" />
+                    <circle cx="50" cy="50" r="15" fill="currentColor" />
+                </svg>
+
+                <h2 class="section-title">R.S.V.P & Wishes</h2>
+                <p style="font-size: 0.8rem; margin-bottom: 25px; color: var(--dark-green);">Tinggalkan doa dan harapan
+                    terbaik untuk kami.</p>
+
+                <form onsubmit="return kirimUcapan(event)">
+                    <div class="form-group">
+                        <input type="text" id="nama-tamu-input" value="Tamu Spesial" readonly
+                            style="background-color: var(--sage-green); color: var(--dark-green); font-weight: bold;">
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="4" placeholder="Tulis ucapanmu di sini..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">SEND WISHES</button>
+                </form>
+
+                <div class="wish-list">
+                    <div class="wish-item">
+                        <strong>Syaqeela</strong>
+                        <p>Selamat menempuh hidup baru Devanno & Annora. Semoga menjadi keluarga yang sakinah, mawaddah,
+                            warahmah.</p>
+                    </div>
+                    <div class="wish-item">
+                        <strong>Boy Wiliam</strong>
+                        <p>Lancar sampai hari H ya! Undangannya elegan banget!</p>
+                    </div>
+                </div>
+
+                <p style="margin-top: 50px; font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase;">
+                    Created with <i class="fa-solid fa-leaf" style="color:var(--dark-green)"></i> by Anno.Tech
+                </p>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
